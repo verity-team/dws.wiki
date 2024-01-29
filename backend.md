@@ -2,7 +2,7 @@
 
 Hello :) the purpose of this write-up is to explain what we have built and how you can make use of it.
 
-All of the [truthememes.io](https://truthememes.io) software is open source. We are happy to contribute to the ecosystem and encourage others to use our code and build on top of it.
+All of the [truthmemes.io](https://truthmemes.io) software is open source. We are happy to contribute to the ecosystem and encourage others to use our code and build on top of it.
 
 ## Overview and purpose
 
