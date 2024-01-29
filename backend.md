@@ -1,6 +1,6 @@
 # The truth memes token backend
 
-Hello :smile: the purpose of this write-up is to explain how and why the [truthmemes.io](https://truthmemes.io) backend was built.
+Hello :smile: the purpose of this write-up is to explain how and why the [truthmemes.io backend](https://github.com/verity-team/dws) was built.
 
 This article is primarily for fellow software devs (who wish to build on top of it) or for devops engineers (who need to run / operate it).
 
